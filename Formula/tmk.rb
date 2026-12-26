@@ -2,7 +2,7 @@
 class Tmk < Formula
   desc "Every project in its own tmux session"
   homepage "https://github.com/Miklakapi/tmk"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   depends_on "fzf"
@@ -10,13 +10,13 @@ class Tmk < Formula
   depends_on "tmux"
 
   on_arm do
-    url "https://github.com/Miklakapi/tmk/releases/download/v0.1.0/tmk_0.1.0_darwin_arm64.tar.gz"
-    sha256 "57362c2852a6a57ed33c5b51e2f69aef4ac6c40310e46809752598ddf0b4b5ff"
+    url "https://github.com/Miklakapi/tmk/releases/download/v0.2.0/tmk_0.2.0_darwin_arm64.tar.gz"
+    sha256 "9fd1762d3ae18a7b33ac062dc2e373958a272b23a0fd796a55f456a1e54ab6d7"
   end
 
   on_intel do
-    url "https://github.com/Miklakapi/tmk/releases/download/v0.1.0/tmk_0.1.0_darwin_amd64.tar.gz"
-    sha256 "167691454c9d8b2e8ae2864062c9d5ba06ac9f434db42be7d86a50ca610c5a1d"
+    url "https://github.com/Miklakapi/tmk/releases/download/v0.2.0/tmk_0.2.0_darwin_amd64.tar.gz"
+    sha256 "5580ae311cf09b04fccaf7c55c18ecccb3d955a49b1cc299ddabe9ed99f15e23"
   end
 
   def install
