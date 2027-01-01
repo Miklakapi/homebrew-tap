@@ -2,19 +2,19 @@
 class Toss < Formula
   desc "Toss your scripts at any server"
   homepage "https://github.com/Miklakapi/toss"
-  version "0.1.1"
+  version "1.0.0"
   license "MIT"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/Miklakapi/toss/releases/download/v0.1.1/toss_0.1.1_darwin_arm64.tar.gz"
-    sha256 "933cd7a7d96ede84e03481603e06a44e88bc4bb2d5bd038a1874bce66b1e3535"
+    url "https://github.com/Miklakapi/toss/releases/download/v1.0.0/toss_1.0.0_darwin_arm64.tar.gz"
+    sha256 "c1f44d063300599b76d733fc2f040f68699db8cb17b5c83aa3db0edc4ed9c287"
   end
 
   on_intel do
-    url "https://github.com/Miklakapi/toss/releases/download/v0.1.1/toss_0.1.1_darwin_amd64.tar.gz"
-    sha256 "4513051ed8014c911f1df195bc2730d513c6f1e674dce7c6c930af2312b0c629"
+    url "https://github.com/Miklakapi/toss/releases/download/v1.0.0/toss_1.0.0_darwin_amd64.tar.gz"
+    sha256 "aac97ea20872a2110d1c591a749094b26bf7f6ea3be62da153e8d5c7d339ca69"
   end
 
   def install
